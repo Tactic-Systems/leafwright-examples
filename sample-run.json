@@ -1,0 +1,35 @@
+{
+  "samples": [
+    {
+      "run": 1,
+      "ms": 10107,
+      "bytes": 25852,
+      "server": "Vercel"
+    },
+    {
+      "run": 2,
+      "ms": 2460,
+      "bytes": 25852,
+      "server": "Vercel"
+    },
+    {
+      "run": 3,
+      "ms": 2553,
+      "bytes": 25852,
+      "server": "Vercel"
+    },
+    {
+      "run": 4,
+      "ms": 3878,
+      "bytes": 25852,
+      "server": "Vercel"
+    },
+    {
+      "run": 5,
+      "ms": 2759,
+      "bytes": 25852,
+      "server": "Vercel"
+    }
+  ],
+  "medianMs": 2759
+}

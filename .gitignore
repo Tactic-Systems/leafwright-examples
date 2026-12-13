@@ -1,0 +1,8 @@
+.env*
+.next/
+node_modules/
+results/
+supabase/.temp/
+supabase/.branches/
+
+*.pdf
